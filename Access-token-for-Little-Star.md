@@ -1,6 +1,6 @@
 ## How to generate token
 
-1. Go to [GitHub Personal access tokens page]([https://github.com/settings/tokens](https://github.com/settings/tokens/new)) and click generate new token button.
+1. Go to [GitHub Personal access tokens page](https://github.com/settings/tokens](https://github.com/settings/tokens/new) and click generate new token button.
 2. Enter the token name.
 3. Choose **repo** *scope checkbox.*
 4. Click generate button in the bottom.
