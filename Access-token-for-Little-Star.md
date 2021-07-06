@@ -18,9 +18,9 @@
 
 ## Privacy & Security
 
-LittleStar use 2 GitHub access tokens:
+LittleStar use two GitHub access tokens:
 
-1. ***Token One***: Token generate by GitHub OAuth when use click "Github Login" at the login panel. This token only use ***user:read scope*** which help user generate account quickly and Little Star also use it to support limited and base features:
+1. ***Token One***: Token generate by GitHub OAuth when user click "Github Login" at the login panel. This token only use ***user:read scope*** which help user generate account quickly and Little Star also use it to support limited and base features:
     1. Generate user info
     2. Get repositories base info (Public repositories only)
     3. Get repositories README info (Public repositories only)
@@ -30,7 +30,7 @@ LittleStar use 2 GitHub access tokens:
 
 2. ***Token Second:*** Token generate by user manually use ***repo scope*** which can offer user more permission and can release more Little Star feature like:
     1. Support Private or enterprise  repositories
-    2. Star(UnStar) repositories 
+    2. Star(UnStar) repositories in Little Star app
 
     LittleStar use this token to replace Token One when access GitHub API if this token exit.
 
