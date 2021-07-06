@@ -3,10 +3,13 @@
 1. Go to [GitHub Personal access tokens page]([https://github.com/settings/tokens](https://github.com/settings/tokens/new)) and click generate new token button.
 2. Enter the token name.
 3. Choose **repo** *scope checkbox.*
+![](https://raw.githubusercontent.com/alianrock/LittleStar/main/images/scope.png)
 4. Click generate button in the bottom.
 5. Copy the token and paste in the Setting panel → Access token input or tip dialog input.
+![](https://raw.githubusercontent.com/alianrock/LittleStar/main/images/token1.png)
+![](https://raw.githubusercontent.com/alianrock/LittleStar/main/images/token2.png)
 6. Done!👏 
-![](https://raw.githubusercontent.com/alianrock/LittleStar/main/images/scope.png)
+
 
 ## Token generate by user manually use for?
 
