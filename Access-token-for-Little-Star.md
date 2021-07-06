@@ -6,8 +6,8 @@
 ![](https://raw.githubusercontent.com/alianrock/LittleStar/main/images/scope.png)
 4. Click generate button in the bottom.
 5. Copy the token and paste in the Setting panel → Access token input or tip dialog input.
-![](https://raw.githubusercontent.com/alianrock/LittleStar/main/images/token1.png)
 ![](https://raw.githubusercontent.com/alianrock/LittleStar/main/images/token2.png)
+![](https://raw.githubusercontent.com/alianrock/LittleStar/main/images/token3.png)
 6. Done!👏 
 
 
