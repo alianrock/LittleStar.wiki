@@ -13,8 +13,8 @@
 
 1. Get private repositories base info
 2. Get private repository README info
-3. Get private user's repositories list (include private repositories)
-4. Star or UnStar repositories in app
+3. Get all star repositories list (include private repositories)
+4. Star or UnStar repositories in Little Star
 
 ## Privacy & Security
 
