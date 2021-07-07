@@ -5,7 +5,7 @@
 3. Choose **repo** *scope checkbox.*
 ![](https://raw.githubusercontent.com/alianrock/LittleStar/main/images/scope.png)
 4. Click generate button at bottom.
-5. Copy the token and paste in the ```Setting panel → Access token input``` or ```tip dialog input```.
+5. Copy the token and paste in the ```Setting panel → Access token input``` or ```Token needed tip dialog input```.
 6. Done!👏 
 
 
