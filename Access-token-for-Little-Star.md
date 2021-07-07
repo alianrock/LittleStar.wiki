@@ -35,3 +35,12 @@ LittleStar use two GitHub access tokens:
     LittleStar use this token to replace Token One when access GitHub API if this token exit.
 
     We store this token in locally. It can only be accessed by LittleStar. We would not upload it to anywhere and only use for access Github API. You can remove it in Setting Panel. Make sure you only input them on trusted computers.
+
+## Q&A
+1. "Project not found or GitHub access denied"
+This tip happen when:
+1. The repository you access is deleted or not found.
+2. Token's permission scope is limited. GitHub always return 404 when you don't have permission to access API, check you token scope setting and generate a new one if needed. 
+
+2. "GitHub access token may not config right or need higher permission"
+This  happend when your GitHub API return "Bad credentials" and it means your token is not right. Delete it or generate new one can help.
