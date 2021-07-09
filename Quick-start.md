@@ -1,7 +1,7 @@
 This video on youtube will show you a over picture of how to use Little Star!
 
 
-[![IMAGE ALT TEXT HERE](https://raw.githubusercontent.com/alianrock/LittleStar/main/images/Quick-star.png)](https://www.youtube.com/watch?v=tilbhPob3KI&ab_channel=liana)
+[![Quick Star](https://tva1.sinaimg.cn/large/008i3skNgy1gsap9b0dp2j30et09d414.jpg)](https://www.youtube.com/watch?v=tilbhPob3KI&ab_channel=liana)
 
 Include:
 1. Login with GitHub OAuth
