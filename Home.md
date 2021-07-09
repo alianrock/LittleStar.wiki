@@ -2,7 +2,7 @@
 
 Hi, I'am Lian 🙋‍♂️, a developer from Guangzhou China.
 
-```Little Star ⭐️ ```comes from an idea of categorizing projects directly when clicking GitHub Star button, I can manage and local my GitHub stars quickly 🔎 . So building an browser extension with comfortable UI comes to my mind🤖. 
+```Little Star ⭐️ ```comes from an idea of categorizing projects directly when clicking GitHub Star button, and I want to manage and local my GitHub stars quickly 🔎. So building an browser extension with comfortable UI comes to my mind🤖. 
 
 After many beta versions, bug fixes👨‍💻‍, and a lot of help with feedback from friends, ```Little Star 1.0.0 ⭐️ ``` finally launched🎉🎉🎉. ```Little Star 1.0.0``` may not be perfect and there are still many features need to be completed, I will try my best to make it better.
 
@@ -25,3 +25,10 @@ Hope Little Star can help you manage your stars and expore more awesome projects
 8. [Back up](https://github.com/alianrock/LittleStar/wiki/Back-up)
 9. [Dark mode](https://github.com/alianrock/LittleStar/wiki/Web-app)
 10. [Edit category](https://github.com/alianrock/LittleStar/wiki/Web-app)
+
+## Feedback
+You can send me email or submit issue in this project.
+
+Email: wzlrocker@gmail.com
+
+Issues: [Link](https://github.com/alianrock/LittleStar/issues)
