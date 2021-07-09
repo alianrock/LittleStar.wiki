@@ -9,8 +9,8 @@ After many beta versions, bug fixes👨‍💻‍, and a lot of help with feedba
 Hope Little Star can help you manage your stars and expore more awesome projects.
 
 ## Links:
-- 🏡  Home page: [https://www.littlestarcloud.com](https://www.littlestarcloud.com)
-- 🔖  Web App: [https://www.littlestarcloud.com/home](https://www.littlestarcloud.com/home)
+- 🏡  Home page: [Page](https://www.littlestarcloud.com)
+- 🔖  Web App: [Page](https://www.littlestarcloud.com/home)
 - 🧩  Chrome extension: [Download](https://chrome.google.com/webstore/detail/little-star-github-stars/kmjfdonmflchjdlmeoecbmebfpnafpec)
 - 🗃  Edge extension: [Download](https://microsoftedge.microsoft.com/addons/detail/little-star-github-star/behkfidincjlemlfiiabjhgdffhmhpce)
 
