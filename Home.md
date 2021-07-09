@@ -23,8 +23,8 @@ Hope Little Star can help you manage your stars and expore more awesome projects
 6. [Share category](https://github.com/alianrock/LittleStar/wiki/Share-category)
 7. [Web app](https://github.com/alianrock/LittleStar/wiki/Web-app)
 8. [Back up](https://github.com/alianrock/LittleStar/wiki/Back-up)
-9. [Dark mode](https://github.com/alianrock/LittleStar/wiki/Web-app)
-10. [Edit category](https://github.com/alianrock/LittleStar/wiki/Web-app)
+9. [Dark mode](https://github.com/alianrock/LittleStar/wiki/Dark-mode)
+10. [Edit category](https://github.com/alianrock/LittleStar/wiki/Edit-category)
 
 ## Feedback
 You can send me email or submit issue in this project.
