@@ -1,4 +1,4 @@
-Web app is more convenience for manage stars.
+Web app is more convenience for managing stars.
 
 See video below for more details: 
 
