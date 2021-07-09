@@ -1,7 +1,7 @@
-This video on youtube will show you a over picture of how to use Little Star!
+This video on youtube will show you a picture of how to use Little Star!
 
 
-[![Quick Star](https://tva1.sinaimg.cn/large/008i3skNgy1gsap9b0dp2j30et09d414.jpg)](https://www.youtube.com/watch?v=tilbhPob3KI&ab_channel=liana)
+[![](https://tva1.sinaimg.cn/large/008i3skNgy1gsap9b0dp2j30et09d414.jpg)](https://www.youtube.com/watch?v=tilbhPob3KI&ab_channel=liana)
 
 Include:
 1. Login with GitHub OAuth
