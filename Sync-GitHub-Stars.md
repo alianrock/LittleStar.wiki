@@ -4,4 +4,4 @@ Sometimes data may not be synchronized and you can click the sync button at Litt
 
 See video for more details (Aync Github stars):
 
-[![](https://tva1.sinaimg.cn/large/008i3skNgy1gsaucnphnlj30es0a8gpi.jpg))](https://www.youtube.com/watch?v=9_qd52aTZ8s&ab_channel=liana)
+[![Sync GitHub Stars](https://tva1.sinaimg.cn/large/008i3skNgy1gsaucnphnlj30es0a8gpi.jpg)](https://www.youtube.com/watch?v=9_qd52aTZ8s&ab_channel=liana)
