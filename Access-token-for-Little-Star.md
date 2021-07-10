@@ -13,8 +13,10 @@
 
 1. Get repository base info
 2. Get repository README info
-3. Get all star repositories list (include private repositories if you choose **repo** scope)
+3. Get all star repositories list
 4. Star or UnStar repositories in Little Star
+
+If you choose **repo** scope, private repositories be supported. **public_repo** scope only supported public respositoires. 
 
 ## Privacy & Security
 
