@@ -16,7 +16,7 @@
 3. Get all star repositories list
 4. Star or UnStar repositories in Little Star
 
-If you choose **repo** scope, private repositories be supported. **public_repo** scope only supported public respositoires. 
+If you choose **repo** scope, private repositories are supported. **public_repo** scope only support public respositoires. 
 
 ## Privacy & Security
 
