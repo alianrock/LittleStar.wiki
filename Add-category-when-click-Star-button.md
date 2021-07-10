@@ -1,4 +1,4 @@
-Little Star will pop up the category edit panel when you click Github Star button.
+Little Star will pop up the category editing panel when you click Github Star button.
 
 See video for more details:
 
