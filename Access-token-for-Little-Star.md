@@ -2,7 +2,7 @@
 
 1. Go to [GitHub Personal access tokens page](https://github.com/settings/tokens/new) and click ```generate new token``` button.
 2. Enter the token name.
-3. Choose **repo** *scope checkbox.*
+3. Choose **repo** scope checkbox. (**repo:repo_publish** scope is enough if you don't need to access private repository)
 ![](https://raw.githubusercontent.com/alianrock/LittleStar/main/images/scope.png)
 4. Click generate button at bottom.
 5. Copy the token and paste in the ```Setting panel → Access token input``` or ```Token needed tip dialog input```.
@@ -11,9 +11,9 @@
 
 ## Token generate by user manually use for?
 
-1. Get private repositories base info
-2. Get private repository README info
-3. Get all star repositories list (include private repositories)
+1. Get repository base info
+2. Get repository README info
+3. Get all star repositories list (include private repositories if you choose **repo** scope)
 4. Star or UnStar repositories in Little Star
 
 ## Privacy & Security
