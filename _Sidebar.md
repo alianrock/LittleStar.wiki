@@ -14,6 +14,6 @@
 6. [Add category when click Star button](https://github.com/alianrock/LittleStar/wiki/Add-category-when-click-Star-button)
 7. [Share category](https://github.com/alianrock/LittleStar/wiki/Share-category)
 8. [Web app](https://github.com/alianrock/LittleStar/wiki/Web-app)
-9. [Back up](https://github.com/alianrock/LittleStar/wiki/Back-up)
+9. [Backup](https://github.com/alianrock/LittleStar/wiki/Backup)
 10. [Dark mode](https://github.com/alianrock/LittleStar/wiki/Dark-mode)
 11. [Edit category](https://github.com/alianrock/LittleStar/wiki/Edit-category)
