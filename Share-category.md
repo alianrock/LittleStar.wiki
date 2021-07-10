@@ -1,4 +1,4 @@
-Category can be shared by using the share link.
+Category can be shared by using the sharing link.
 
 See video for more details:
 
