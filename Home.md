@@ -6,7 +6,7 @@ Hi, I'am Lian 🙋‍♂️, a developer from Guangzhou China.
 
 After many beta versions, bug fixes👨‍💻‍, and a lot of help with feedback from friends, ```Little Star 1.0.0 ⭐️ ``` finally launched🎉🎉🎉. ```Little Star 1.0.0``` may not be perfect and there are still many features need to be completed, I will try my best to make it better.
 
-Hope Little Star can help you manage your stars and expore more awesome projects.
+Hope Little Star can help you manage your stars and explore more awesome projects.
 
 ## Links:
 - 🏡  Home page: [Page](https://www.littlestarcloud.com)
