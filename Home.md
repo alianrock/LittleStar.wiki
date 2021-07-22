@@ -1,8 +1,6 @@
 ## Welcome to the Little Star wiki 📒!
 
-Hi, I'am Lian 🙋‍♂️, a developer from Guangzhou China.
-
-Little Star⭐️ is a 
+Hi, I'am Lian 🙋‍♂️, the developer of Little Star.
 
 ```Little Star ⭐️ ```comes from an idea of categorizing projects directly when clicking GitHub Star button, and I want to manage and local my GitHub stars quickly 🔎. So building a browser extension with comfortable UI comes to my mind🤖. 
 
