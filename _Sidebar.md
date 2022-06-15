@@ -8,7 +8,7 @@
 
 1. [Home](https://github.com/alianrock/LittleStar/wiki/Home)
 2. [Quick start](https://github.com/alianrock/LittleStar/wiki/Quick-start)
-3. [Generage Access token for Little Star](https://github.com/alianrock/LittleStar/wiki/Access-token-for-Little-Star)
+3. [Generage Access token for Little Star](https://github.com/alianrock/LittleStar/wiki/Access-token)
 4. [Sync GitHub Stars](https://github.com/alianrock/LittleStar/wiki/Sync-GitHub-Stars)
 5. [Create new category](https://github.com/alianrock/LittleStar/wiki/Create-new-category)
 6. [Add category when click Star button](https://github.com/alianrock/LittleStar/wiki/Add-category-when-click-Star-button)
